@@ -1,0 +1,29 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 2,
+  "name": "attorney-profile/attorney-grid",
+  "title": "Attorney Grid",
+  "category": "widgets",
+  "icon": "groups",
+  "description": "Display attorneys with filtering and layout options.",
+  "keywords": ["attorney", "law", "grid"],
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "practiceArea": {
+      "type": "string",
+      "default": ""
+    },
+    "postsToShow": {
+      "type": "number",
+      "default": 6
+    },
+    "layoutStyle": {
+      "type": "string",
+      "default": "grid"
+    }
+  },
+  "editorScript": "file:./assets/js/attorney-grid.js",
+  "render": "file:./inc/blocks/attorney-grid.php"
+}

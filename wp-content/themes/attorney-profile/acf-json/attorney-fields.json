@@ -1,0 +1,173 @@
+{
+    "key": "group_attorney_profile",
+    "title": "Attorney Profile",
+    "fields": [
+        {
+            "key": "field_headshot",
+            "label": "Headshot",
+            "name": "headshot",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "thumbnail",
+            "library": "all"
+        },
+        {
+            "key": "field_job_title",
+            "label": "Job Title",
+            "name": "job_title",
+            "type": "text"
+        },
+        {
+            "key": "field_firm",
+            "label": "Firm",
+            "name": "firm",
+            "type": "text"
+        },
+        {
+            "key": "field_location",
+            "label": "Location",
+            "name": "location",
+            "type": "text"
+        },
+        {
+            "key": "field_short_bio",
+            "label": "Short Bio",
+            "name": "short_bio",
+            "type": "textarea",
+            "rows": 3
+        },
+        {
+            "key": "field_long_bio",
+            "label": "Long Bio",
+            "name": "long_bio",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "full"
+        },
+        {
+            "key": "field_specialties",
+            "label": "Specialties",
+            "name": "specialties",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Specialty",
+            "sub_fields": [
+                {
+                    "key": "field_specialty_item",
+                    "label": "Specialty",
+                    "name": "specialty",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_case_results",
+            "label": "Case Results",
+            "name": "case_results",
+            "type": "repeater",
+            "layout": "row",
+            "button_label": "Add Case Result",
+            "sub_fields": [
+                {
+                    "key": "field_case_amount",
+                    "label": "Amount",
+                    "name": "amount",
+                    "type": "text"
+                },
+                {
+                    "key": "field_case_description",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "textarea",
+                    "rows": 2
+                }
+            ]
+        },
+        {
+            "key": "field_testimonials",
+            "label": "Testimonials",
+            "name": "testimonials",
+            "type": "repeater",
+            "layout": "row",
+            "button_label": "Add Testimonial",
+            "sub_fields": [
+                {
+                    "key": "field_testimonial_name",
+                    "label": "Name",
+                    "name": "name",
+                    "type": "text"
+                },
+                {
+                    "key": "field_testimonial_quote",
+                    "label": "Quote",
+                    "name": "quote",
+                    "type": "textarea",
+                    "rows": 3
+                }
+            ]
+        },
+        {
+            "key": "field_contact_info",
+            "label": "Contact Info",
+            "name": "contact_info",
+            "type": "group",
+            "sub_fields": [
+                {
+                    "key": "field_contact_email",
+                    "label": "Email",
+                    "name": "email",
+                    "type": "email"
+                },
+                {
+                    "key": "field_contact_phone",
+                    "label": "Phone",
+                    "name": "phone",
+                    "type": "text"
+                },
+                {
+                    "key": "field_contact_website",
+                    "label": "Website",
+                    "name": "website",
+                    "type": "url"
+                }
+            ]
+        },
+        {
+            "key": "field_seo",
+            "label": "SEO",
+            "name": "seo",
+            "type": "group",
+            "sub_fields": [
+                {
+                    "key": "field_seo_title",
+                    "label": "SEO Title",
+                    "name": "seo_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_seo_description",
+                    "label": "SEO Description",
+                    "name": "seo_description",
+                    "type": "textarea",
+                    "rows": 3
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "attorney"
+            }
+        ]
+    ],
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "description": "",
+    "modified": 1717814400
+}
