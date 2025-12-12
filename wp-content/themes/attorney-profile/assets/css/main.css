@@ -1,0 +1,15 @@
+body {
+font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.attorney-grid .list-group-item .card {
+border: none;
+}
+
+.testimonial-slider blockquote {
+display: none;
+}
+
+.testimonial-slider blockquote.active {
+display: block;
+}
